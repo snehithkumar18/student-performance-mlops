@@ -1,0 +1,9 @@
+{
+  "model_name": "gradient_boosting",
+  "version": "1.0.0",
+  "rmse": 2.4817,
+  "mae": 1.9074,
+  "r2": 0.9257,
+  "n_train_samples": 960,
+  "n_test_samples": 240
+}

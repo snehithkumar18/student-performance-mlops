@@ -1,0 +1,7 @@
+services:
+  mlops-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./mlruns:/app/mlruns
